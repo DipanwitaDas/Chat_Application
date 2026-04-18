@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+
+    <title>Chat Application</title>
+</head>
+<body>
+    <h1 class="title">Welcome to iChat</h1>
+    <div class="main">
+        <div class="name">
+            <span><i class="fas fa-user"></i></span>
+            <input 
+            type="text" 
+            id ="name" 
+            class="name-input" 
+            value="anonymous"
+            maxlength="20"
+            />
+        </div>
+
+        <ul class="message-container" id="message-container">
+            <li class="message-left">
+                <p class="message">
+                    lorem ipsum
+                    <span>bluebird , 24th april , 12:00 PM</span>
+                </p>
+            </li>
+
+            <li class="message-right">
+                <p class="message">
+                    lorem ipsum
+                    <span>bluebird , 24th april , 12:00 PM</span>
+                </p>
+            </li>
+
+            <li class="message-feedback">
+                <p class="feedback" id = "feedback">
+                    bluebird is typing...
+                </p>
+            </li>
+        </ul>
+
+        <form class="message-form" id="message-form">
+            <input type="text" name="message" id="message-input" class="message-input">
+            <div class="v-divider"></div>
+            <button type="submit" class="submit-button">
+                send <span><i class="fas fa-paper-plane"></i></span>
+            </button>
+        </form>
+
+        <h3 class="clients-total" id="clients-total">Total clients: 2</h3>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/moment.js/2.30.1/moment.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="main.js"></script>
+
+</body>
+</html>
